@@ -1,4 +1,6 @@
 {
+    "name": "Transcriptor de Audio",
+    "short_name": "Transcriptor",
     "theme_color": "#8936FF",
     "background_color": "#2EC6FE",
     "icons": [
@@ -19,6 +21,6 @@
     "display": "standalone",
     "dir": "auto",
     "lang": "es-419",
-    "start_url": "https://elaborate-mermaid-7b385b.netlify.app/",
-    "scope": "https://elaborate-mermaid-7b385b.netlify.app/"
+    "start_url": "/",
+    "scope": "/"
 }
