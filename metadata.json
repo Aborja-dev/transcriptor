@@ -1,0 +1,6 @@
+{
+  "name": "Transcriptor de Audio con Diarización",
+  "description": "Herramienta para subir archivos de audio, estimar el consumo de tokens, transcribir distinguiendo entre diferentes hablantes, y descargar el resultado en formato de texto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
